@@ -6,6 +6,22 @@
 <title>Touch designer visuals</title>
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="arch.css">
+<style>
+  /* SIZE AND POSITION: change these */
+  .videos{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;   /* flex-start = left, flex-end = right */
+    gap:16px;                 /* space between videos */
+    margin-top:20px;          /* space above */
+  }
+  .videos iframe{
+    width:420px;              /* video width */
+    max-width:100%;
+    aspect-ratio:16/9;        /* shape: use 9/16 for vertical, 1/1 for square */
+    border:2px solid #000080;
+  }
+</style>
 </head>
 <body class="page">
 
@@ -13,10 +29,16 @@
 <h1>Touch designer visuals</h1>
 <!-- EDIT: replace this line with your explanation -->
 <p>Explanation coming soon :]</p>
-<img class="art" src="arch-touch.webp" alt="Touch designer visuals">
-<img class="art" src="arch-error.webp" alt="Touch designer visuals">
-<img class="art" src="arch-particles.webp" alt="Touch designer visuals">
-<img class="art" src="arch-fibres.webp" alt="Touch designer visuals">
+
+<div class="videos">
+  <iframe src="https://player.vimeo.com/video/1258150272" title="Touch designer visual 1" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe>
+  <iframe src="https://player.vimeo.com/video/1258150273" title="Touch designer visual 2" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe>
+  <iframe src="https://player.vimeo.com/video/1258150274" title="Touch designer visual 3" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe>
+  <iframe src="https://player.vimeo.com/video/1258153413" title="Touch designer visual 4" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe>
+  <iframe src="https://player.vimeo.com/video/1258154901" title="Touch designer visual 5" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe>
+  <iframe src="https://player.vimeo.com/video/1258154924" title="Touch designer visual 6" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe>
+  <iframe src="https://player.vimeo.com/video/1258154937" title="Touch designer visual 7" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe>
+</div>
 
 <script src="page.js"></script>
 </body>

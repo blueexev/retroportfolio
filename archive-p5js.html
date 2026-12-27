@@ -6,6 +6,22 @@
 <title>P5.js explorations</title>
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="arch.css">
+<style>
+  /* SIZE AND POSITION: change these */
+  .videos{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;   /* flex-start = left, flex-end = right */
+    gap:16px;                 /* space between videos */
+    margin-top:20px;          /* space above */
+  }
+  .videos iframe{
+    width:420px;              /* video width */
+    max-width:100%;
+    aspect-ratio:16/9;        /* shape: 1/1 for square, 9/16 for vertical */
+    border:2px solid #000080;
+  }
+</style>
 </head>
 <body class="page">
 
@@ -13,10 +29,14 @@
 <h1>P5.js explorations</h1>
 <!-- EDIT: replace this line with your explanation -->
 <p>Explanation coming soon :]</p>
-<img class="art" src="arch-face.webp" alt="P5.js explorations">
-<img class="art" src="arch-flower.webp" alt="P5.js explorations">
-<img class="art" src="arch-pacman.webp" alt="P5.js explorations">
-<img class="art" src="arch-weave.webp" alt="P5.js explorations">
+
+<div class="videos">
+  <iframe src="https://player.vimeo.com/video/1258155028" title="P5.js exploration 1" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe>
+  <iframe src="https://player.vimeo.com/video/1258154998" title="P5.js exploration 2" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe>
+  <iframe src="https://player.vimeo.com/video/1258154980" title="P5.js exploration 3" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe>
+  <iframe src="https://player.vimeo.com/video/1258154966" title="P5.js exploration 4" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe>
+  <iframe src="https://player.vimeo.com/video/1258154959" title="P5.js exploration 5" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe>
+</div>
 
 <script src="page.js"></script>
 </body>
