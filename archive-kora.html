@@ -6,14 +6,67 @@
 <title>Kora</title>
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="arch.css">
+<style>
+  .story{max-width:720px;margin:0 auto}
+  .story h2{border-bottom:2px solid #000080;margin-top:32px}
+  body.page .story img.art{margin:16px auto;max-width:420px}
+  /* PHOTOS: change 200px to make them bigger or smaller */
+  .pics{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}
+  body.page .pics img{flex:1 1 200px;min-width:0;width:0;height:auto;align-self:flex-start}
+  /* VIDEOS: change 340px to resize */
+  .videos{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+  .videos iframe{width:340px;max-width:100%;aspect-ratio:16/9;border:2px solid #000080}
+</style>
 </head>
 <body class="page">
 
 <p><a href="archive.html">[back to archive]</a></p>
-<h1>Kora</h1>
-<img class="art" src="arch-kora.webp" alt="Kora">
-<!-- EDIT: replace this line with your explanation -->
-<p>Explanation coming soon :]</p>
+<div class="story">
+<h1>Kora: the impure air detecting birdie</h1>
+<img class="art" src="arch-kora.webp" alt="Kora, a yellow bird on a white disc">
+<h2>Problem statement</h2>
+<p>Indoor spaces like homes, offices, and classrooms frequently suffer from poor ventilation, leading to high concentrations of carbon dioxide and other pollutants. Traditional indoor air quality monitors are often ineffective because they rely on disruptive alerts (lights, beeping) or a digital display that users may overlook or ignore. As a result, occupants remain unaware of deteriorating air quality, and the associated health risks such as reduced cognitive function and general lethargy go unaddressed.</p>
+<h2>Inspiration</h2>
+<div class="pics">
+  <img src="https://portfolios.immers.org/vaishnavi-chettiar-sod23/wp-content/uploads/sites/102/2025/10/birdie-1920x1080-1-1024x576.jpg" alt="Inspiration: the canary" loading="lazy">
+</div>
+<p>The idea originates from the early 20th-century mining practice where canary birds were used as biological alarms to detect toxic gases like carbon monoxide (CO) and methane (CH₄). When these sensitive birds became ill or died, miners knew it was unsafe and evacuated immediately. This simple yet effective warning system inspired the creation of a modern equivalent, a “digital canary” that alerts users when indoor air quality becomes unhealthy.</p>
+<h2>Mood board</h2>
+<div class="pics">
+  <img src="https://portfolios.immers.org/vaishnavi-chettiar-sod23/wp-content/uploads/sites/102/2025/10/Screenshot-2025-10-28-144821.png" alt="Mood board" loading="lazy">
+  <img src="https://portfolios.immers.org/vaishnavi-chettiar-sod23/wp-content/uploads/sites/102/2025/10/Screenshot-2025-10-28-145214-1024x725.png" alt="Mood board" loading="lazy">
+</div>
+<h2>Prototypes</h2>
+<div class="pics">
+  <img src="https://portfolios.immers.org/vaishnavi-chettiar-sod23/wp-content/uploads/sites/102/2025/10/WhatsApp-Image-2025-04-03-at-15.02.00_a378c0b9-768x1024.jpg" alt="Prototype" loading="lazy">
+  <img src="https://portfolios.immers.org/vaishnavi-chettiar-sod23/wp-content/uploads/sites/102/2025/10/WhatsApp-Image-2025-04-03-at-15.02.00_65ba9808-768x1024.jpg" alt="Prototype" loading="lazy">
+  <img src="https://portfolios.immers.org/vaishnavi-chettiar-sod23/wp-content/uploads/sites/102/2025/10/WhatsApp-Image-2025-04-03-at-15.02.00_4b08a9ef-768x1024.jpg" alt="Prototype" loading="lazy">
+  <img src="https://portfolios.immers.org/vaishnavi-chettiar-sod23/wp-content/uploads/sites/102/2025/10/WhatsApp-Image-2025-04-14-at-17.34.15_bdd61291-768x1024.jpg" alt="Prototype" loading="lazy">
+  <img src="https://portfolios.immers.org/vaishnavi-chettiar-sod23/wp-content/uploads/sites/102/2025/10/WhatsApp-Image-2025-04-14-at-17.34.15_2609780b-768x1024.jpg" alt="Prototype" loading="lazy">
+  <img src="https://portfolios.immers.org/vaishnavi-chettiar-sod23/wp-content/uploads/sites/102/2025/10/WhatsApp-Image-2025-04-14-at-17.34.15_27c59687-768x1024.jpg" alt="Prototype" loading="lazy">
+</div>
+<h2>Form exploration</h2>
+<div class="pics">
+  <img src="https://portfolios.immers.org/vaishnavi-chettiar-sod23/wp-content/uploads/sites/102/2025/10/WhatsApp-Image-2025-10-21-at-7.08.21-PM-1024x715.jpeg" alt="Form exploration" loading="lazy">
+</div>
+<h2>Concept note</h2>
+<p>Kora is a smart air quality monitoring system designed to raise awareness about pollution through a friendly bird companion. Equipped with dust sensors, RGB feedback, and interactive movements, Kora visually responds to air quality, turning red and moving when air quality spikes, and resting calmly when the air is clean.</p>
+<p>Kora aims to make invisible threats like air pollution visible and relatable, especially at homes. By combining technology with character-driven design, Kora sparks curiosity and action toward cleaner living environments.</p>
+<h2>Final outcome</h2>
+<p>Kora is an interactive, bird inspired air quality companion that transforms invisible pollution into a visible and emotional experience through light and motion. Evolving from the Birdy concept, the fully functional prototype features a real-time dust sensor that triggers a color changing LED and servo driven movements, allowing the bird to visually and physically respond to air quality changes.</p>
+<p>The redesigned bird form is lightweight, balanced, and aesthetically refined, aligning with the original vision while enhancing both engagement and expressiveness. Through multiple rounds of testing and refinement, the team achieved a technically sound and visually appealing prototype that demonstrates the seamless integration of physical computing and design.</p>
+<p>Kora engages users through visual storytelling and responsive behavior, turning data into empathy. More than just a sensor, Kora is a living reminder to care about the air we share.</p>
+<h2>Other Arduino explorations</h2>
+<div class="videos">
+  <iframe src="https://player.vimeo.com/video/1131302543?loop=1" title="Arduino exploration 1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+  <iframe src="https://player.vimeo.com/video/1131302720?loop=1" title="Arduino exploration 2" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+  <iframe src="https://player.vimeo.com/video/1131302778?loop=1" title="Arduino exploration 3" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+  <iframe src="https://player.vimeo.com/video/1131302817?loop=1" title="Arduino exploration 4" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+  <iframe src="https://player.vimeo.com/video/1131302851?loop=1" title="Arduino exploration 5" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+</div>
+<h2>Conclusion</h2>
+<p>The CO₂/AQI Birdie Monitor reimagines an old survival tool into a modern household environmental companion. It reminds us that the best designs are often those that combine human intuition, environmental responsibility, and simplicity.</p>
+</div>
 
 <script src="page.js"></script>
 </body>
